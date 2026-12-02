@@ -38,7 +38,7 @@ function ComponentLinks({ title, items }: { title: string; items: Item[] }) {
           <li key={item.to}>
             <Link
               to={item.to}
-              className="group flex items-center justify-between gap-4 border-b border-border py-4 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+              className="group flex items-center justify-between gap-4 border-b border-border py-4 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               <span>
                 <span className="block text-sm font-medium text-foreground">{item.name}</span>
@@ -118,7 +118,7 @@ export default function Home() {
           <p className="text-muted-foreground">Want to see a complete composition?</p>
           <Link
             to="/signup"
-            className="inline-flex w-fit items-center gap-2 rounded-sm font-medium text-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+            className="inline-flex w-fit items-center gap-2 rounded-sm font-medium text-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
             Explore the signup form
             <ArrowRightLinear aria-hidden="true" className="size-4" />

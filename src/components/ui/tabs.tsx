@@ -29,7 +29,7 @@ export function Tab({ className, ...props }: TabProps) {
       className={composeClass(
         [
           'cursor-pointer rounded-full px-3 py-1 text-sm/6 font-semibold text-muted-foreground',
-          'focus:outline-none data-focus:outline data-focus:outline-ring',
+          'focus:not-data-focus:outline-none data-focus:outline-2 data-focus:outline-primary data-focus:outline-offset-2',
           'data-hover:bg-foreground/5 data-hover:text-foreground',
           'data-selected:bg-primary data-selected:text-primary-foreground data-selected:data-hover:bg-primary',
         ].join(' '),

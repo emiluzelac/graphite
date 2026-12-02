@@ -16,7 +16,7 @@ export function DisclosureButton({ className, ...props }: DisclosureButtonProps)
       className={composeClass(
         [
           'group flex w-full cursor-pointer items-center justify-between text-left text-sm/6 font-medium text-foreground',
-          'focus:outline-none data-focus:outline data-focus:outline-ring',
+          'focus:not-data-focus:outline-none data-focus:outline-2 data-focus:outline-primary',
         ].join(' '),
         className,
       )}

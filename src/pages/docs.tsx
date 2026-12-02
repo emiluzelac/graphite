@@ -30,7 +30,7 @@ const components: Components = {
   a: ({ children, href }) => (
     <a
       href={href}
-      className="rounded-sm font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+      className="rounded-sm font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
     >
       {children}
     </a>
@@ -45,7 +45,7 @@ const components: Components = {
   pre: ({ children }) => (
     <pre
       tabIndex={0}
-      className="my-6 max-w-full overflow-x-auto rounded-xl border border-border bg-card p-5 text-sm leading-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring [&_code]:bg-transparent [&_code]:p-0"
+      className="my-6 max-w-full overflow-x-auto rounded-xl border border-border bg-card p-5 text-sm leading-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary [&_code]:bg-transparent [&_code]:p-0"
     >
       {children}
     </pre>
@@ -53,7 +53,7 @@ const components: Components = {
   table: ({ children }) => (
     <div
       tabIndex={0}
-      className="my-6 max-w-full overflow-x-auto rounded-xl border border-border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+      className="my-6 max-w-full overflow-x-auto rounded-xl border border-border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       <table className="w-full border-collapse text-left text-sm leading-6">{children}</table>
     </div>

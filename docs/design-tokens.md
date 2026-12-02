@@ -154,13 +154,18 @@ Radius derivations in `@theme inline`: `--radius-sm: calc(var(--radius) - 4px)`,
 | ghost hover `bg-gray-100`, menu/listbox `data-focus:bg-gray-100` | `data-hover:bg-foreground/5`, `data-focus:bg-foreground/10`        |
 | selected checkmarks `text-sky-600`                               | `text-primary`                                                    |
 | `data-invalid:` red-500                                          | `data-invalid:border-destructive` etc.                            |
-| focus outlines `outline-gray-900` / `outline-sky-600`            | `data-focus:outline-ring`                                         |
+| focus outlines `outline-gray-900` / `outline-sky-600`            | `data-focus:outline-2 data-focus:outline-primary`                 |
 | `rounded-lg/xl` on components                                    | `rounded-md/lg/xl` from radius tokens (visually same at default)  |
 | per-component `dark:*` colors                                    | Mode-aware semantic tokens instead                               |
 
 Opaque `bg-card`, `bg-popover`, `bg-accent`, and `bg-secondary` remain available
 for token-contract compatibility, not as replacements for glass panels or their
 interaction washes.
+
+Focus rings are **2px solid `primary`** (ink in light, near-white in dark), which
+clears the 3:1 non-text contrast floor on the glass surfaces. Fields and glass
+triggers hug the control at `outline-offset: 0`; solid-filled controls (buttons,
+selected tabs) use `outline-offset-2` so the ring does not merge into the fill.
 
 ## Where the tokens live
 

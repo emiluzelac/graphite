@@ -207,8 +207,9 @@ directive. The registry does not set up framework-specific client boundaries.
 ## Preserve Graphite's styling contract
 
 Use semantic utilities such as `bg-background`, `text-foreground`,
-`text-muted-foreground`, `border-border`, and `outline-ring`. Retheme through
-variables rather than hardcoded gray ramps or per-component light/dark overrides.
+`text-muted-foreground`, `border-border`, and `outline-primary` for focus rings.
+Retheme through variables rather than hardcoded gray ramps or per-component
+light/dark overrides.
 
 | Surface or state | Treatment |
 | --- | --- |
@@ -216,6 +217,7 @@ variables rather than hardcoded gray ramps or per-component light/dark overrides
 | Inline input, trigger, secondary/outline button | `glass-flat`: translucent surface and border |
 | Nested panel or hover wash | `bg-foreground/5` |
 | Focused menu/option row or active wash | `bg-foreground/10` |
+| Focus ring | 2px solid `primary`; offset `0` on fields and glass triggers, `2` on solid-filled buttons and tabs |
 | Primary/destructive action or selected control indicator | Its deliberate solid semantic control styling |
 | Syntax-highlighted code block | Opaque `bg-card` for stable contrast |
 

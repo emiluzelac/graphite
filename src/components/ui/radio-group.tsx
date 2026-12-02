@@ -25,7 +25,7 @@ export function Radio<T>({ className, children, ...props }: RProps<T>) {
       className={composeClass(
         [
           'group relative flex cursor-pointer rounded-lg glass-flat px-5 py-4 transition',
-          'focus:not-data-focus:outline-none data-focus:outline data-focus:outline-ring',
+          'focus:not-data-focus:outline-none data-focus:outline-2 data-focus:outline-primary',
           'data-checked:bg-foreground/10',
         ].join(' '),
         className,

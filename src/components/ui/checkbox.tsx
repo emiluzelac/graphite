@@ -10,7 +10,7 @@ export function Checkbox({ className, ...props }: CheckboxProps) {
       className={composeClass(
         [
           'group flex size-5 shrink-0 cursor-pointer items-center justify-center rounded-md glass-flat transition',
-          'focus:not-data-focus:outline-none data-focus:outline data-focus:outline-offset-2 data-focus:outline-ring',
+          'focus:not-data-focus:outline-none data-focus:outline-2 data-focus:outline-offset-2 data-focus:outline-primary',
           'data-checked:border-primary data-checked:bg-primary',
           'data-indeterminate:border-primary data-indeterminate:bg-primary',
         ].join(' '),

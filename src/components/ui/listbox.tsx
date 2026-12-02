@@ -25,7 +25,7 @@ export function ListboxButton({ className, children, ...props }: LBProps) {
       className={composeClass(
         [
           'relative w-full cursor-pointer rounded-lg glass-flat py-1.5 pr-10 pl-3 text-left text-sm/6 text-foreground',
-          'data-focus:outline-2 data-focus:-outline-offset-2 data-focus:outline-ring data-hover:border-foreground/25',
+          'data-focus:outline-2 data-focus:-outline-offset-2 data-focus:outline-primary data-hover:border-foreground/25',
         ].join(' '),
         className,
       )}

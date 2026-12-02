@@ -13,7 +13,7 @@ import { composeClass } from '@/lib/cn'
 export const buttonVariants = cva(
   [
     'inline-flex items-center justify-center gap-2 font-semibold transition',
-    'focus:not-data-focus:outline-none data-focus:outline data-focus:outline-2 data-focus:outline-ring',
+    'focus:not-data-focus:outline-none data-focus:outline-2 data-focus:outline-primary data-focus:outline-offset-2',
     'cursor-pointer data-disabled:cursor-not-allowed data-disabled:opacity-50',
   ],
   {

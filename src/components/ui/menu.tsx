@@ -25,7 +25,7 @@ export function MenuButton({ className, ...props }: MenuButtonProps) {
       className={composeClass(
         [
           'inline-flex cursor-pointer items-center gap-2 rounded-md glass-flat px-3 py-1.5 text-sm/6 font-semibold text-foreground',
-          'focus:not-data-focus:outline-none data-focus:outline data-focus:outline-ring',
+          'focus:not-data-focus:outline-none data-focus:outline-2 data-focus:outline-primary',
           'data-hover:bg-foreground/5 data-open:bg-foreground/5',
         ].join(' '),
         className,

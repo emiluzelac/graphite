@@ -27,7 +27,7 @@ export function ComboboxInput<T>({ className, ...props }: ComboboxInputProps<'in
         className={composeClass(
           [
             'w-full rounded-lg glass-flat py-1.5 pr-10 pl-3 text-sm/6 text-foreground placeholder:text-muted-foreground',
-            'data-focus:outline-2 data-focus:-outline-offset-2 data-focus:outline-ring data-hover:border-foreground/25',
+            'data-focus:outline-2 data-focus:-outline-offset-2 data-focus:outline-primary data-hover:border-foreground/25',
           ].join(' '),
           className,
         )}
