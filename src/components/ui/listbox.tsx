@@ -10,7 +10,7 @@ import {
 } from '@headlessui/react'
 import type { ReactNode } from 'react'
 import { composeClass } from '@/lib/cn'
-import { SortVerticalLinear, UnreadLinear } from '@emiluzelac/icona'
+import { ChevronUpDownLinear, UnreadLinear } from '@emiluzelac/icona'
 
 export function Listbox<T>(props: ListboxProps<'div', T>) {
   return <HUIListbox {...(props as ListboxProps<'div', T>)} />
@@ -31,7 +31,7 @@ export function ListboxButton({ className, children, ...props }: LBProps) {
       )}
     >
       {children as ReactNode}
-      <SortVerticalLinear className="pointer-events-none absolute top-1/2 right-2.5 size-4 -translate-y-1/2 text-muted-foreground" />
+      <ChevronUpDownLinear className="pointer-events-none absolute top-1/2 right-2.5 size-4 -translate-y-1/2 text-muted-foreground" />
     </HUIListboxButton>
   )
 }
