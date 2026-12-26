@@ -132,6 +132,16 @@ own gradient variables.
 Icon-using registry items declare the published `@emiluzelac/icona` dependency.
 No local icon-library checkout is required.
 
+## License
+
+Graphite is available under the [MIT License](LICENSE). Include the copyright
+and permission notice when distributing copies or substantial portions of
+Graphite, including components copied from the registry.
+
+Third-party dependencies keep their own licenses. [Icona](https://github.com/emiluzelac/icona)
+provides [Solar Icons](https://solar-icons.vercel.app) by 480 Design under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Where this lives
 
 This repository is developed in a private Forgejo and mirrored here: every commit

@@ -248,3 +248,15 @@ Before handing off an integration, use the consuming app's existing type/build
 checks and exercise keyboard navigation, dialog dismissal and focus return,
 disabled/invalid states, light/dark mode, and narrow layouts. Inspect the final
 diff for unintended component replacements or theme changes.
+
+## License and attribution
+
+Graphite components use the [MIT License](https://github.com/emiluzelac/graphite/blob/main/LICENSE).
+Include its copyright and permission notice when distributing copies or
+substantial portions of the code. You can include the notice in your app’s
+third-party licenses file.
+
+If you use [Icona](https://github.com/emiluzelac/icona), credit
+[Solar Icons](https://solar-icons.vercel.app) by 480 Design, link to
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and describe any
+changes you make to the icons.
